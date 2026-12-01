@@ -1,18 +1,18 @@
 {% set name = "cplot" %}
-{% set version = "0.9.3" %}
+{% set version = "0.10.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/cplot-{{ version }}.tar.gz
-  sha256: 5534dcb977ac01238be9633d2f3bf0e6079b8c56b3923c643648609421cb10d0
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/cplot-{{ version }}.tar.gz
+  sha256: 3051c0d4679357262101d11b1ce0ec42d710d47c54429d9623b914c8d5774bc7
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   host:
