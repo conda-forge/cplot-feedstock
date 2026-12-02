@@ -1,0 +1,48 @@
+schema_version: 1
+
+context:
+  version: "0.10.1"
+
+package:
+  name: cplot
+  version: ${{ version }}
+
+source:
+  url: https://files.pythonhosted.org/packages/source/c/cplot/cplot-${{ version }}.tar.gz
+  sha256: 3051c0d4679357262101d11b1ce0ec42d710d47c54429d9623b914c8d5774bc7
+
+build:
+  number: 0
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - setuptools >=61
+    - pip
+  run:
+    - python >=${{ python_min }}
+    - matplotlib-base
+    - numpy >=1.20.0
+    # - matplotx >=0.3.10
+    # - npx
+
+tests:
+  - python:
+      imports:
+        - cplot
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  summary: Plot complex-valued functions
+  license: GPL-3.0-only
+  license_file: LICENSE
+  homepage: https://pypi.org/project/cplot/
+
+extra:
+  recipe-maintainers:
+    - ocefpaf
