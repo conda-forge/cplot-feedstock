@@ -5,7 +5,7 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/cplot-feedstock
 
 Home: https://pypi.org/project/cplot/
 
-Package license: GPL-3.0-or-later
+Package license: GPL-3.0-only
 
 Summary: Plot complex-valued functions
 
