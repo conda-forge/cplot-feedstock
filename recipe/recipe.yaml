@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.4"
+  version: "0.10.6"
 
 package:
   name: cplot
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/cplot/cplot-${{ version }}.tar.gz
-  sha256: eced9112bb79bbe86d15745c556977e22ddc170900591fe91e11ecfdd47d5e8f
+  sha256: 01f72f944c935b73bfec8fa7bc314db6f6bd65ff9bc100bbdd835c6ea12f9259
 
 build:
   number: 0
